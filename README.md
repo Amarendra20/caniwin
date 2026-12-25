@@ -2,7 +2,7 @@
 
 An agent that reads contest pages and says if a given person can win the cash. It runs on a 2B open weight model on a CPU. Every run is traced with Sentry Agent Tracing.
 
-[Watch the demo](demo.mp4)
+[Watch the demo](https://github.com/Amarendra20/caniwin/blob/main/demo.mp4)
 
 ## Result
 
